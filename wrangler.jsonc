@@ -1,1 +1,7 @@
-
+{
+  "name": "mystic-maze-legal",
+  "compatibility_date": "2026-12-19",
+  "assets": {
+    "directory": "./public"
+  }
+}
